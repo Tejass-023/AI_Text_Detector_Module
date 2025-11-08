@@ -1,0 +1,130 @@
+description,department
+"Pipe leaking near my house","water"
+"No water supply in colony","water"
+"Broken streetlight on main road","electricity"
+"Power outage since morning","electricity"
+"Garbage pile not cleared","sanitization"
+"Dustbins overflowing near market","sanitization"
+"Pothole in front of school","road"
+"Road broken near bus stop","road"
+"There is a pothole on the main road",roads
+"Streetlight not working in my area",electricity
+"Water pipeline leakage near colony",water
+"Garbage not collected from street",sanitation
+"Overflowing drainage issue",sanitation
+"Broken road near school",roads
+"No electricity since morning",electricity
+"Tap water leakage outside house",water
+"Trash bin is full and stinking",sanitation
+"Street light is blinking continuously",electricity
+"Cracks on the road causing traffic",roads
+"Water tank overflow near building",water
+"Electric pole wire hanging loose",electricity
+"Drainage smell near my home",sanitation
+"Footpath broken near market",roads
+"No water supply since yesterday",water
+"Transformer spark in my area",electricity
+"Garbage dumped on roadside",sanitation
+"Manhole open near main road",roads
+"Low voltage issue in apartment",electricity
+"Water tap broken in society park",water
+"Drainage water flowing on road",sanitation
+"Street full of potholes",roads
+"Electricity cut every evening",electricity
+"Pipe leakage near bus stop",water
+"Garbage collection delayed for 3 days",sanitation
+"Road damaged due to rain",roads
+"Light not working near temple",electricity
+"No water pressure in kitchen tap",water
+"Drainage overflow near school",sanitation
+"Speed breaker broken and unsafe",roads
+"Power fluctuation during night",electricity
+"Water tanker not coming today",water
+"Stagnant dirty water on street",sanitation
+"Road full of mud and stones",roads
+"Bulb fused in streetlight",electricity
+"Pipe burst near playground",water
+"Garbage burning causing pollution",sanitation
+"New road construction left incomplete",roads
+"Power cut due to cable issue",electricity
+"Water leakage near underground pipe",water
+"Plastic waste thrown everywhere",sanitation
+"Street signboard fallen due to pothole",roads
+"Streetlights flickering at night",electricity
+"Tap water smells bad",water
+"Overflowing trash bin near park",sanitation
+"Side road full of potholes",roads
+"No current in half of the colony",electricity
+"Water line broken near office",water
+"Drain cleaning required immediately",sanitation
+description,department
+Water leaking near main gate,Water
+Pipe burst in kitchen,Water
+Water dripping from ceiling,Water
+Leakage in bathroom tap,Water
+Water overflowing in street,Water
+Water flowing from manhole,Water
+Drainage leaking near park,Water
+Tap dripping in school,Water
+Water pipe broken on 5th street,Water
+Water leakage near office building,Water
+Broken pipeline in colony,Water
+Water seeping from underground,Water
+Water leak in restaurant kitchen,Water
+Burst water main in city road,Water
+Water leaking from public fountain,Water
+Wet floor due to leakage,Water
+Water dripping from AC pipe,Water
+Water flowing in empty plot,Water
+Leakage near hospital basement,Water
+Tap leaking in public toilet,Water
+Pothole in front of library,Road
+Broken streetlight at MG road,Road
+Road has large pothole,Road
+Uneven pavement on park street,Road
+Hole in road near school,Road
+Cracked road at main junction,Road
+Road damage near bus stop,Road
+Deep pothole in colony lane,Road
+Broken road near market,Road
+Damaged road near hospital,Road
+Street damaged by rain,Road
+Potholes on highway,Road
+Road sunken near bridge,Road
+Traffic hazard on damaged road,Road
+Sidewalk damaged near park,Road
+Road erosion near river bank,Road
+Road collapse on hill slope,Road
+Broken electricity pole near mall,Electricity
+Streetlight not working near library,Electricity
+Electric pole fallen on road,Electricity
+Power outage near school,Electricity
+Flickering streetlight in colony,Electricity
+Electrical short circuit in streetlight,Electricity
+Overhead cable fallen near park,Electricity
+Faulty streetlight at junction,Electricity
+Power line damaged near bus stop,Electricity
+Electric pole damaged in storm,Electricity
+Streetlight broken near hospital,Electricity
+Electricity failure on main road,Electricity
+Transformer malfunction in area,Electricity
+Streetlight flickering near market,Electricity
+Power cut in neighborhood,Electricity
+Faulty wiring in streetlamp,Electricity
+Garbage pile on park street,Sanitization
+Overflowing trash bin near school,Sanitization
+Garbage dumped on roadside,Sanitization
+Trash scattered near river,Sanitization
+Uncollected garbage in colony,Sanitization
+Waste accumulation near market,Sanitization
+Garbage heap near bus stop,Sanitization
+Trash on sidewalk in city center,Sanitization
+Overflowing dustbin in park,Sanitization
+Garbage strewn near hospital,Sanitization
+Littering on street near mall,Sanitization
+Garbage left in empty plot,Sanitization
+Waste lying on main road,Sanitization
+Trash pile near library,Sanitization
+Unattended garbage near temple,Sanitization
+Waste not collected in society,Sanitization
+Garbage near pond in village,Sanitization
